@@ -8,7 +8,10 @@ contour_files contains all deep mantle anisotropy contour files sorted by splitt
 plot_with_gmt contains GMT plotting scripts for all grid files. 
 
 Cite:
-To be filled out once the paper is published.
+Wolf, J., Long, M. D., Li, M., & Garnero, E. (2023).
+Global compilation of deep mantle anisotropy observations and possible correlation with low velocity provinces.
+Geochemistry, Geophysics, Geosystems, 24, e2023GC011070.
+https://doi.org/10.1029/2023GC011070.
 
 If you have any questions, please reach out to Jonathan. 
 Also, if you have knowledge of previously suggested deep mantle anisotropy locations from peer-reviewed publications that are not included here, please let Jonathan know.
