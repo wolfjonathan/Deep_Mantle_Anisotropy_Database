@@ -33,8 +33,8 @@ gmt psxy LLVP_grid/3model_2016_1.txt.txt   -Sc.05  -Gplum1 -R -J -O -K >> Sdiff_
 #gmt psxy LLVP_contours/3model_2016_2.txt   -R -J -O -W1,black -K >> Sdiff_new.eps
 #gmt psxy LLVP_contours/3model_2016_1.txt   -R -J -O -W1,black -K >> Sdiff_new.eps
 
-gmt psxy Sdiff_new_grid/Wolf_etal_inreview.txt -Sc.05  -Gmediumpurple1 -R -J -O -K >> Sdiff_new.eps
-gmt psxy Sdiff_new_grid/Wolf_etal_inprep.txt  -Sc.05  -Gmediumpurple1 -R -J -O -K >> Sdiff_new.eps
+gmt psxy Sdiff_new_grid/Wolf_etal_2023c.txt -Sc.05  -Gmediumpurple1 -R -J -O -K >> Sdiff_new.eps
+gmt psxy Sdiff_new_grid/Wolf_etal_2024.txt  -Sc.05  -Gmediumpurple1 -R -J -O -K >> Sdiff_new.eps
 gmt psxy Sdiff_new_grid/Wolf_etal_2023a.txt  -Sc.05  -Gmediumpurple1 -R -J -O -K >> Sdiff_new.eps
 gmt psxy Sdiff_new_grid/Wolf_and_Long_2022.txt  -Sc.05  -Gmediumpurple1 -R -J -O -K >> Sdiff_new.eps
 gmt psxy Sdiff_new_grid/Cottaar_and_Romanowicz_2013.txt  -Sc.05  -Gmediumpurple1 -R -J -O -K >> Sdiff_new.eps

@@ -57,7 +57,7 @@ gmt psxy SKS-SKKS_grid/Wolf_and_Long_2022.txt   -Sc.05  -Gmediumpurple1 -R -J -O
 gmt psxy SKS-SKKS_grid/Wolf_etal_2019.txt       -Sc.05  -Gmediumpurple1 -R -J -O -K >> SKS-SKKS.eps
 gmt psxy SKS-SKKS_grid/Wolf_etal_2023b_2.txt    -Sc.05  -Gmediumpurple1 -R -J -O -K >> SKS-SKKS.eps
 gmt psxy SKS-SKKS_grid/Wolf_etal_2023b.txt      -Sc.05  -Gmediumpurple1 -R -J -O -K >> SKS-SKKS.eps
-gmt psxy SKS-SKKS_grid/Wolf_etal_inprep.txt     -Sc.05  -Gmediumpurple1 -R -J -O -K >> SKS-SKKS.eps
+gmt psxy SKS-SKKS_grid/Wolf_etal_2024.txt     -Sc.05  -Gmediumpurple1 -R -J -O -K >> SKS-SKKS.eps
 gmt psxy SKS-SKKS_grid/Roy_etal_2014.txt     -Sc.05  -Gmediumpurple1 -R -J -O -K >> SKS-SKKS.eps
 
 gmt pscoast -R -J -Dc -A10000 -W.5,dimgray -O -K >> SKS-SKKS.eps
