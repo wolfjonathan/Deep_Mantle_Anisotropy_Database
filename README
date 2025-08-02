@@ -8,7 +8,7 @@ contour_files contains all deep mantle anisotropy contour files sorted by splitt
 plot_with_gmt contains GMT plotting scripts for all grid files.
 
 A Python script for plotting this database using PyGMT can be found at
-https://github.com/yvonnefroehlich/gmt-pygmt-plotting/tree/main/006_tomographies_databases#006_tomographies_databases -> 02_db_deepaniso.
+https://github.com/yvonnefroehlich/gmt-pygmt-plotting/tree/main/006_tomographies_databases#006_tomographies_databases -> folder 02_db_deepaniso.
 
 Cite:
 To be filled out once the paper is published.
